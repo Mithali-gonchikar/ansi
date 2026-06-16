@@ -12,7 +12,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/Mithali-gonchikar/ansii.git'
+                git branch: 'master', url: 'https://github.com/Mithali-gonchikar/ansi.git'
             }
         }
 
